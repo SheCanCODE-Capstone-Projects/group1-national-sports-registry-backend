@@ -28,11 +28,9 @@ public class User {
     @Column(nullable = false, unique = true, length = 150)
     private String email;
 
-    // Always a hash, never the real password. Never return it in a response
     @Column(nullable = false)
     private String passwordHash;
 
-    // TODO: change to @ManyToOne when the Federation and Club entities exist
     private Long federationId;
 
     private Long clubId;
