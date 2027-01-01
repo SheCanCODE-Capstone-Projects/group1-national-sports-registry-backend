@@ -30,8 +30,8 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
+.vscode/
 
+.env
 *.log
 application-local.properties
-config.bat
-node_modules
